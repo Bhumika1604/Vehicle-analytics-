@@ -1,0 +1,13 @@
+# Minimal NvDCF config; for full options copy config_tracker_NvDCF_perf.yml from the DeepStream install.
+BaseConfig: {minDetectorConfidence: 0.3}
+TargetManagement:
+  enableBboxUnClipping: 1
+  maxTargetsPerStream: 150
+  minIouDiff4NewTarget: 0.5
+  probationAge: 3
+  earlyTerminationAge: 1
+  maxShadowTrackingAge: 30
+TrajectoryManagement: {useUniqueID: 1}
+DataAssociator: {dataAssociatorType: 0, associationMatcherType: 1, checkClassMatch: 1, minMatchingScore4Overall: 0.0}
+StateEstimator: {stateEstimatorType: 1}
+VisualTracker: {visualTrackerType: 1, useColorNames: 1, useHog: 0, featureImgSizeLevel: 2, featureFocusOffsetFactor_y: -0.2, filterLr: 0.075, filterChannelWeightsLr: 0.1, gaussianSigma: 0.75}

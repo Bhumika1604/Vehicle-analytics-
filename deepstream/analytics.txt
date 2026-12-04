@@ -1,0 +1,13 @@
+[property]
+enable=1
+config-width=1280
+config-height=720
+osd-mode=2
+display-font-size=12
+[line-crossing-stream-0]
+enable=1
+# x1;y1;x2;y2 of the direction arrow (first 4) and the counting line (last 4)
+line-crossing-Entry=640;500;640;440;0;430;1280;430
+class-id=-1
+extended=0
+mode=loose

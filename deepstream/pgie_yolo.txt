@@ -1,0 +1,22 @@
+# Primary detector. Export YOLOv8 to ONNX and build the DeepStream-Yolo parser
+# (github.com/marcoslucianops/DeepStream-Yolo) - see README. NOT tested here (no GPU).
+[property]
+gpu-id=0
+net-scale-factor=0.0039215697906911373
+model-color-format=0
+onnx-file=yolov8n.onnx
+labelfile-path=labels_coco.txt
+batch-size=1
+network-mode=2
+num-detected-classes=80
+gie-unique-id=1
+process-mode=1
+network-type=0
+cluster-mode=2
+maintain-aspect-ratio=1
+symmetric-padding=1
+parse-bbox-func-name=NvDsInferParseYolo
+custom-lib-path=libnvdsinfer_custom_impl_Yolo.so
+[class-attrs-all]
+nms-iou-threshold=0.45
+pre-cluster-threshold=0.25
